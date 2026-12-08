@@ -1,0 +1,618 @@
+[
+  {
+    "id": "DEAL-1050",
+    "account": "Redwood Senior Living",
+    "stage": "Closed Won",
+    "amount": 64226,
+    "closeDate": "2026-09-01"
+  },
+  {
+    "id": "DEAL-1039",
+    "account": "Beacon Hill Clinics",
+    "stage": "Closed-Won",
+    "amount": 10291,
+    "closeDate": "2026-09-02"
+  },
+  {
+    "id": "DEAL-1019",
+    "account": "Alto Mesa Mining",
+    "stage": "Closed-Won",
+    "amount": 8649,
+    "closeDate": "2026-09-03"
+  },
+  {
+    "id": "DEAL-1011",
+    "account": "Zenith Optics",
+    "stage": "Closed-Won",
+    "amount": 15769,
+    "closeDate": "2026-09-04"
+  },
+  {
+    "id": "DEAL-1038",
+    "account": "Prairie State Bank",
+    "stage": "Closed-Won",
+    "amount": 9615,
+    "closeDate": "2026-09-04"
+  },
+  {
+    "id": "DEAL-1001",
+    "account": "Harborlight Shipping",
+    "stage": "Closed-Won",
+    "amount": 9206,
+    "closeDate": "2026-09-05"
+  },
+  {
+    "id": "DEAL-1004",
+    "account": "Elm Street Pharmacy",
+    "stage": "Closed-Won",
+    "amount": 12229,
+    "closeDate": "2026-09-06"
+  },
+  {
+    "id": "DEAL-1006",
+    "account": "Foxglove Cosmetics",
+    "stage": "Closed-Won",
+    "amount": 12786,
+    "closeDate": "2026-09-06"
+  },
+  {
+    "id": "DEAL-1033",
+    "account": "Driftwood Resorts",
+    "stage": "Closed-Won",
+    "amount": 16314,
+    "closeDate": "2026-09-07"
+  },
+  {
+    "id": "DEAL-1041",
+    "account": "Silverline Telecom",
+    "stage": "Closed-Won",
+    "amount": 12415,
+    "closeDate": "2026-09-07"
+  },
+  {
+    "id": "DEAL-1012",
+    "account": "Prairie State Bank",
+    "stage": "Closed-Won",
+    "amount": 17784,
+    "closeDate": "2026-09-08"
+  },
+  {
+    "id": "DEAL-1064",
+    "account": "Bluepine Retail Group",
+    "stage": "Closed Won",
+    "amount": 48562,
+    "closeDate": "2026-09-08"
+  },
+  {
+    "id": "DEAL-1015",
+    "account": "Marigold Events",
+    "stage": "Closed-Won",
+    "amount": 7915,
+    "closeDate": "2026-09-09"
+  },
+  {
+    "id": "DEAL-1016",
+    "account": "Trailhead Coffee",
+    "stage": "Closed-Won",
+    "amount": 10247,
+    "closeDate": "2026-09-09"
+  },
+  {
+    "id": "DEAL-1029",
+    "account": "Beacon Hill Clinics",
+    "stage": "Closed-Won",
+    "amount": 17644,
+    "closeDate": "2026-09-09"
+  },
+  {
+    "id": "DEAL-1052",
+    "account": "Silverline Telecom",
+    "stage": "Closed Won",
+    "amount": 60544,
+    "closeDate": "2026-09-09"
+  },
+  {
+    "id": "DEAL-1009",
+    "account": "Northbeam Insurance",
+    "stage": "Closed-Won",
+    "amount": 6817,
+    "closeDate": "2026-09-10"
+  },
+  {
+    "id": "DEAL-1037",
+    "account": "Cascadia Foods",
+    "stage": "Closed-Won",
+    "amount": 10228,
+    "closeDate": "2026-09-10"
+  },
+  {
+    "id": "DEAL-1005",
+    "account": "Cedar Court Realty",
+    "stage": "Closed-Won",
+    "amount": 11363,
+    "closeDate": "2026-09-11"
+  },
+  {
+    "id": "DEAL-1008",
+    "account": "Prairie State Bank",
+    "stage": "Closed-Won",
+    "amount": 9126,
+    "closeDate": "2026-09-11"
+  },
+  {
+    "id": "DEAL-1061",
+    "account": "Nightjar Security",
+    "stage": "Closed Won",
+    "amount": 58575,
+    "closeDate": "2026-09-11"
+  },
+  {
+    "id": "DEAL-1002",
+    "account": "Fernbrook Media",
+    "stage": "Closed-Won",
+    "amount": 8897,
+    "closeDate": "2026-09-12"
+  },
+  {
+    "id": "DEAL-1026",
+    "account": "Copperline Manufacturing",
+    "stage": "Closed-Won",
+    "amount": 15940,
+    "closeDate": "2026-09-12"
+  },
+  {
+    "id": "DEAL-1032",
+    "account": "Riverbend Brewing",
+    "stage": "Closed-Won",
+    "amount": 14217,
+    "closeDate": "2026-09-12"
+  },
+  {
+    "id": "DEAL-1059",
+    "account": "Elm Street Pharmacy",
+    "stage": "Closed Won",
+    "amount": 58697,
+    "closeDate": "2026-09-12"
+  },
+  {
+    "id": "DEAL-1020",
+    "account": "Xenia Robotics",
+    "stage": "Closed-Won",
+    "amount": 15073,
+    "closeDate": "2026-09-13"
+  },
+  {
+    "id": "DEAL-1025",
+    "account": "Jetstream Travel",
+    "stage": "Closed-Won",
+    "amount": 8618,
+    "closeDate": "2026-09-13"
+  },
+  {
+    "id": "DEAL-1065",
+    "account": "Delta Pier Imports",
+    "stage": "Closed Won",
+    "amount": 38386,
+    "closeDate": "2026-09-13"
+  },
+  {
+    "id": "DEAL-1042",
+    "account": "Glacier Peak Outfitters",
+    "stage": "Closed Won",
+    "amount": 64844,
+    "closeDate": "2026-09-15"
+  },
+  {
+    "id": "DEAL-1035",
+    "account": "Tamarack Outdoor",
+    "stage": "Closed-Won",
+    "amount": 6184,
+    "closeDate": "2026-09-17"
+  },
+  {
+    "id": "DEAL-1040",
+    "account": "Delta Pier Imports",
+    "stage": "Closed-Won",
+    "amount": 12687,
+    "closeDate": "2026-09-18"
+  },
+  {
+    "id": "DEAL-1046",
+    "account": "Driftwood Resorts",
+    "stage": "Closed Won",
+    "amount": 52307,
+    "closeDate": "2026-09-19"
+  },
+  {
+    "id": "DEAL-1058",
+    "account": "Quarry Road Brewing",
+    "stage": "Closed Won",
+    "amount": 54790,
+    "closeDate": "2026-09-20"
+  },
+  {
+    "id": "DEAL-1024",
+    "account": "Redwood Senior Living",
+    "stage": "Closed-Won",
+    "amount": 6353,
+    "closeDate": "2026-09-22"
+  },
+  {
+    "id": "DEAL-1044",
+    "account": "Quartzite Glass",
+    "stage": "Closed Won",
+    "amount": 26643,
+    "closeDate": "2026-09-22"
+  },
+  {
+    "id": "DEAL-1053",
+    "account": "Fairhaven Books",
+    "stage": "Closed Won",
+    "amount": 32682,
+    "closeDate": "2026-09-22"
+  },
+  {
+    "id": "DEAL-1031",
+    "account": "Nightjar Security",
+    "stage": "Closed-Won",
+    "amount": 8761,
+    "closeDate": "2026-09-23"
+  },
+  {
+    "id": "DEAL-1060",
+    "account": "Pinnacle Legal",
+    "stage": "Closed Won",
+    "amount": 37913,
+    "closeDate": "2026-09-23"
+  },
+  {
+    "id": "DEAL-1036",
+    "account": "Elm Street Pharmacy",
+    "stage": "Closed-Won",
+    "amount": 11177,
+    "closeDate": "2026-09-24"
+  },
+  {
+    "id": "DEAL-1017",
+    "account": "Osprey Marine",
+    "stage": "Closed-Won",
+    "amount": 11804,
+    "closeDate": "2026-09-25"
+  },
+  {
+    "id": "DEAL-1063",
+    "account": "Granite Peak Energy",
+    "stage": "Closed Won",
+    "amount": 68030,
+    "closeDate": "2026-09-25"
+  },
+  {
+    "id": "DEAL-1049",
+    "account": "Indigo Textiles",
+    "stage": "Closed Won",
+    "amount": 48435,
+    "closeDate": "2026-09-26"
+  },
+  {
+    "id": "DEAL-1034",
+    "account": "Trailhead Coffee",
+    "stage": "Closed-Won",
+    "amount": 17734,
+    "closeDate": "2026-09-28"
+  },
+  {
+    "id": "DEAL-1047",
+    "account": "Granite Peak Energy",
+    "stage": "Closed Won",
+    "amount": 50886,
+    "closeDate": "2026-09-28"
+  },
+  {
+    "id": "DEAL-1003",
+    "account": "Quartzite Glass",
+    "stage": "Closed-Won",
+    "amount": 16416,
+    "closeDate": "2026-09-30"
+  },
+  {
+    "id": "DEAL-1045",
+    "account": "Prairie State Bank",
+    "stage": "Closed Won",
+    "amount": 57886,
+    "closeDate": "2026-10-02"
+  },
+  {
+    "id": "DEAL-1054",
+    "account": "Indigo Textiles",
+    "stage": "Closed Won",
+    "amount": 47132,
+    "closeDate": "2026-10-02"
+  },
+  {
+    "id": "DEAL-1048",
+    "account": "Westfield Grocers",
+    "stage": "Closed Won",
+    "amount": 31099,
+    "closeDate": "2026-10-03"
+  },
+  {
+    "id": "DEAL-1007",
+    "account": "Delta Pier Imports",
+    "stage": "Closed-Won",
+    "amount": 10461,
+    "closeDate": "2026-10-04"
+  },
+  {
+    "id": "DEAL-1010",
+    "account": "Willow Creek Farms",
+    "stage": "Closed-Won",
+    "amount": 17071,
+    "closeDate": "2026-10-05"
+  },
+  {
+    "id": "DEAL-1028",
+    "account": "Silverline Telecom",
+    "stage": "Closed-Won",
+    "amount": 16418,
+    "closeDate": "2026-10-05"
+  },
+  {
+    "id": "DEAL-1057",
+    "account": "Jetstream Travel",
+    "stage": "Closed Won",
+    "amount": 59631,
+    "closeDate": "2026-10-05"
+  },
+  {
+    "id": "DEAL-1022",
+    "account": "Zenith Optics",
+    "stage": "Closed-Won",
+    "amount": 14082,
+    "closeDate": "2026-10-07"
+  },
+  {
+    "id": "DEAL-1027",
+    "account": "Beacon Hill Clinics",
+    "stage": "Closed-Won",
+    "amount": 17510,
+    "closeDate": "2026-10-08"
+  },
+  {
+    "id": "DEAL-1014",
+    "account": "Yarrow Publishing",
+    "stage": "Closed-Won",
+    "amount": 9849,
+    "closeDate": "2026-10-10"
+  },
+  {
+    "id": "DEAL-1021",
+    "account": "Birchwood Furniture",
+    "stage": "Closed-Won",
+    "amount": 15088,
+    "closeDate": "2026-10-12"
+  },
+  {
+    "id": "DEAL-1043",
+    "account": "Yarrow Publishing",
+    "stage": "Closed Won",
+    "amount": 39146,
+    "closeDate": "2026-10-13"
+  },
+  {
+    "id": "DEAL-1056",
+    "account": "Cedar Court Realty",
+    "stage": "Closed Won",
+    "amount": 51161,
+    "closeDate": "2026-10-13"
+  },
+  {
+    "id": "DEAL-1018",
+    "account": "Beacon Hill Clinics",
+    "stage": "Closed-Won",
+    "amount": 6102,
+    "closeDate": "2026-10-14"
+  },
+  {
+    "id": "DEAL-1051",
+    "account": "Aldergrove Logistics",
+    "stage": "Closed Won",
+    "amount": 30339,
+    "closeDate": "2026-10-14"
+  },
+  {
+    "id": "DEAL-1023",
+    "account": "Anchor Bay Fisheries",
+    "stage": "Closed-Won",
+    "amount": 9882,
+    "closeDate": "2026-10-15"
+  },
+  {
+    "id": "DEAL-1030",
+    "account": "Juniper Health",
+    "stage": "Closed-Won",
+    "amount": 17611,
+    "closeDate": "2026-10-17"
+  },
+  {
+    "id": "DEAL-1013",
+    "account": "Marigold Events",
+    "stage": "Closed-Won",
+    "amount": 13667,
+    "closeDate": "2026-10-18"
+  },
+  {
+    "id": "DEAL-1055",
+    "account": "Westfield Grocers",
+    "stage": "Closed Won",
+    "amount": 35005,
+    "closeDate": "2026-10-22"
+  },
+  {
+    "id": "DEAL-1062",
+    "account": "Keystone Bakeries",
+    "stage": "Closed Won",
+    "amount": 33081,
+    "closeDate": "2026-10-25"
+  },
+  {
+    "id": "DEAL-1068",
+    "account": "Stonehaven Dental",
+    "stage": "Proposal",
+    "amount": 51426,
+    "closeDate": "2026-11-03"
+  },
+  {
+    "id": "DEAL-1072",
+    "account": "Kestrel Aviation",
+    "stage": "Qualification",
+    "amount": 90069,
+    "closeDate": "2026-11-07"
+  },
+  {
+    "id": "DEAL-1074",
+    "account": "Zenith Optics",
+    "stage": "Qualification",
+    "amount": 95850,
+    "closeDate": "2026-11-10"
+  },
+  {
+    "id": "DEAL-1083",
+    "account": "Fernbrook Media",
+    "stage": "Prospecting",
+    "amount": 101345,
+    "closeDate": "2026-11-11"
+  },
+  {
+    "id": "DEAL-1069",
+    "account": "Cobalt Data Services",
+    "stage": "Negotiation",
+    "amount": 46427,
+    "closeDate": "2026-11-12"
+  },
+  {
+    "id": "DEAL-1087",
+    "account": "Trailhead Coffee",
+    "stage": "Negotiation",
+    "amount": 104069,
+    "closeDate": "2026-11-12"
+  },
+  {
+    "id": "DEAL-1076",
+    "account": "Juniper Health",
+    "stage": "Negotiation",
+    "amount": 96446,
+    "closeDate": "2026-11-13"
+  },
+  {
+    "id": "DEAL-1070",
+    "account": "Juniper Health",
+    "stage": "Negotiation",
+    "amount": 101564,
+    "closeDate": "2026-11-15"
+  },
+  {
+    "id": "DEAL-1077",
+    "account": "Harborlight Shipping",
+    "stage": "Proposal",
+    "amount": 47819,
+    "closeDate": "2026-11-15"
+  },
+  {
+    "id": "DEAL-1066",
+    "account": "Dunmore Hotels",
+    "stage": "Proposal",
+    "amount": 45425,
+    "closeDate": "2026-11-16"
+  },
+  {
+    "id": "DEAL-1080",
+    "account": "Foxglove Cosmetics",
+    "stage": "Negotiation",
+    "amount": 84682,
+    "closeDate": "2026-11-18"
+  },
+  {
+    "id": "DEAL-1084",
+    "account": "Redwood Senior Living",
+    "stage": "Proposal",
+    "amount": 58513,
+    "closeDate": "2026-11-19"
+  },
+  {
+    "id": "DEAL-1078",
+    "account": "Bluepine Retail Group",
+    "stage": "Negotiation",
+    "amount": 81170,
+    "closeDate": "2026-11-20"
+  },
+  {
+    "id": "DEAL-1073",
+    "account": "Foxglove Cosmetics",
+    "stage": "Prospecting",
+    "amount": 55959,
+    "closeDate": "2026-11-21"
+  },
+  {
+    "id": "DEAL-1071",
+    "account": "Foxglove Cosmetics",
+    "stage": "Negotiation",
+    "amount": 59998,
+    "closeDate": "2026-11-27"
+  },
+  {
+    "id": "DEAL-1088",
+    "account": "Verdant Agriculture",
+    "stage": "Prospecting",
+    "amount": 102858,
+    "closeDate": "2026-12-01"
+  },
+  {
+    "id": "DEAL-1086",
+    "account": "Emberline Steel",
+    "stage": "Qualification",
+    "amount": 66875,
+    "closeDate": "2026-12-08"
+  },
+  {
+    "id": "DEAL-1067",
+    "account": "Dunmore Hotels",
+    "stage": "Negotiation",
+    "amount": 73589,
+    "closeDate": "2026-12-10"
+  },
+  {
+    "id": "DEAL-1081",
+    "account": "Zephyr Wind Systems",
+    "stage": "Prospecting",
+    "amount": 81011,
+    "closeDate": "2026-12-10"
+  },
+  {
+    "id": "DEAL-1082",
+    "account": "Juniper Health",
+    "stage": "Negotiation",
+    "amount": 75572,
+    "closeDate": "2026-12-18"
+  },
+  {
+    "id": "DEAL-1085",
+    "account": "Alto Mesa Mining",
+    "stage": "Qualification",
+    "amount": 56195,
+    "closeDate": "2026-12-19"
+  },
+  {
+    "id": "DEAL-1079",
+    "account": "Brightpath Software",
+    "stage": "Proposal",
+    "amount": 98720,
+    "closeDate": "2026-12-26"
+  },
+  {
+    "id": "DEAL-1075",
+    "account": "Maple & Main Stores",
+    "stage": "Negotiation",
+    "amount": 74418,
+    "closeDate": "2026-12-29"
+  }
+]

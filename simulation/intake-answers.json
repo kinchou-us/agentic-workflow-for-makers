@@ -1,0 +1,12 @@
+{
+  "originatingRequestId": "REQ-1024",
+  "originatingRequestSummary": "Dashboard revenue doesn't match Finance's close",
+  "requesterName": "Marcus Bell",
+  "answers": {
+    "whoElseUsesIt": "whole-company",
+    "ifWrongForADay": "leadership-or-customers-see-it",
+    "anythingElseFeedsOffIt": "an-ai-tool",
+    "oneTimeOrOngoing": "ongoing",
+    "changesDefinitionOrCalculation": "changes-definition"
+  }
+}

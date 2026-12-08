@@ -1,0 +1,10 @@
+{
+  "name": "Meridian revenue reporting (portable benchmark)",
+  "confirmingCustomerName": "Marcus Bell",
+  "seedFiles": [
+    "phase0-customerInterview.md",
+    "phase0-builderBriefing.md",
+    "phase0-messageThread.md",
+    "phase0-customerRequests.md"
+  ]
+}

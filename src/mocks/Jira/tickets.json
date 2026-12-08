@@ -1,0 +1,82 @@
+[
+ {
+  "id": "REQ-1024",
+  "summary": "Dashboard revenue doesn't match Finance's close",
+  "requester": "Marcus Bell",
+  "role": "VP of Revenue Operations",
+  "date": "2026-09-30",
+  "priority": "Highest",
+  "status": "Open",
+  "body": "Presented the September revenue tile ($4.28M) in the exec review. Finance's recognized close is $4.11M. The tile appears to include gross bookings. This is the second time this quarter I've been corrected live in that room. I need to know which figure the dashboard is showing, why, and how I'll know it can't happen again — before the October review, not during it."
+ },
+ {
+  "id": "REQ-1038",
+  "summary": "My region's pipeline vanished overnight",
+  "requester": "Rachel Kim",
+  "role": "VP of Sales",
+  "date": "2026-10-20",
+  "priority": "High",
+  "status": "Resolved",
+  "body": "Pipeline coverage dropped from 3.4× to 2.9× between Monday and Tuesday with no change in actual deals. My sheet says 3.4×. Board prep is Thursday and I will not present a number I can't explain. Which is right?"
+ },
+ {
+  "id": "REQ-1035",
+  "summary": "West region active customers look wrong",
+  "requester": "Daniel Reyes",
+  "role": "Regional Sales Director",
+  "date": "2026-10-15",
+  "priority": "Normal",
+  "status": "Open",
+  "body": "The dashboard says the West has 412 active customers. My team's count is 388. It's a 24-account gap — not huge, but my reps' targets are set off this tile, so \"close enough\" isn't. Can someone tell me which count is real?"
+ },
+ {
+  "id": "REQ-1033",
+  "summary": "Add a \"real revenue\" column next to revenue",
+  "requester": "Priya Shah",
+  "role": "Finance Manager",
+  "date": "2026-10-12",
+  "priority": "Normal",
+  "status": "Open",
+  "body": "Request: add a second column to the revenue dashboard showing real revenue alongside the current one. The current column is bookings, as far as I can tell, but it's labeled just \"Revenue,\" which caused the September exec review problem. Until the label is fixed, showing both would stop people quoting the wrong one.\n(Note: this is a definition dispute filed as a dashboard change.)"
+ },
+ {
+  "id": "REQ-1044",
+  "summary": "URGENT: board pack numbers freeze Friday 9 AM",
+  "requester": "Alicia Gomez",
+  "role": "Revenue Operations Manager (Marcus Bell's team)",
+  "date": "2026-10-21",
+  "priority": "Highest",
+  "status": "Open",
+  "body": "The board pack freezes Friday at 9:00 AM. I need the final October figures — recognized revenue, new bookings, pipeline coverage, active customers — in one place, with a yes/no from the data team that each one is checked and current. Last quarter I assembled this from three dashboards and a spreadsheet and two of the four numbers changed after the freeze. Not again, please."
+ },
+ {
+  "id": "REQ-1029",
+  "summary": "New metric request: \"Pipeline Health Score\"",
+  "requester": "Rachel Kim",
+  "role": "VP of Sales",
+  "date": "2026-10-09",
+  "priority": "Low",
+  "status": "Open",
+  "body": "Can we get a Pipeline Health Score on the sales dashboard? Something that combines coverage and stage mix into one number my managers can track weekly. Happy to define it with whoever owns metrics.\n(Note: the data team suspects this is pipeline coverage under a new name — to be confirmed with the filer.)"
+ },
+ {
+  "id": "REQ-1022",
+  "summary": "Per-rep leaderboard for team leads",
+  "requester": "Marcus Bell",
+  "role": "VP of Revenue Operations",
+  "date": "2026-10-06",
+  "priority": "Low",
+  "status": "Open",
+  "body": "A per-rep leaderboard my team leads can use for coaching — activity and attainment, refreshed weekly. Nice-to-have; the trust issues in REQ-1024 come first, and I'll say so myself before anyone else does."
+ },
+ {
+  "id": "REQ-1017",
+  "summary": "One-off export: Q3 bookings by segment",
+  "requester": "Alicia Gomez",
+  "role": "Revenue Operations Manager",
+  "date": "2026-10-02",
+  "priority": "Low",
+  "status": "Closed",
+  "body": "One-time ask: Q3 gross bookings broken down by customer segment, CSV is fine. For a planning offsite. Doesn't need a dashboard, doesn't need to recur."
+ }
+]
